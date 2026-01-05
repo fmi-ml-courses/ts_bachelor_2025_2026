@@ -120,7 +120,3 @@ Dataset: ECG data from the previous lecture’s notebook.
 5. Use **at least two classical** and **three neural** models  
 6. Evaluate with **at least five metrics per model**  
 7. Provide concise, clear conclusions for each model and for the overall results  
-
-***
-
-Would you like me to format this as a polished syllabus document (with course overview, grading, and resources) or keep it as a clean Markdown reference for your teaching repository (e.g., GitHub or Notion)?
